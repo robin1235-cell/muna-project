@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./vehicle.css">
+
+</head>
+<body>
+  <!-- 🌍 Responsive Top Bar -->
+<div class="top-bar py-2 bg-primary text-white">
+  <div class="container-fluid px-4">
+    <div class="row align-items-center gy-2">
+      <!-- 📞 Left Side: Contact Info -->
+      <div class="col-12 col-md-6 text-center text-md-start">
+        <small>
+          <span class="me-3 d-block d-md-inline text-white">
+            <i class="bi bi-geo-alt-fill text-white"></i> Nigeria, Lagos, Satellite
+          </span>
+          <span class="me-3 d-block d-md-inline text-white">
+            <i class="bi bi-telephone-fill text-white"></i> +234 803 666 4722
+          </span>
+          <span class="d-block d-md-inline text-white">
+            <i class="bi bi-envelope-fill text-white"></i> bukatee2004@yahoo.com
+          </span>
+        </small>
+      </div>
+
+      <!-- 🌐 Right Side: Social Media -->
+      <div class="col-12 col-md-6 text-center text-md-end">
+        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white me-3"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+ <!-- 🚗 Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center fw-bold text-uppercase text-white" href="index.html">
+      <img src="./images/NOIS.jpg" width="50" alt="Logo" class="me-2">
+      CarDealers
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active text-white" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="/about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="/vehicle.html">Vehicles</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="/team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="/blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 🌟 vehicle Hero Section -->
+<section class="team-hero d-flex align-items-center text-center text-white">
+  <div class="container">
+    <h1 class="display-5 fw-bold mb-3">Vehicles</h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb justify-content-center mb-0">
+        <li class="breadcrumb-item">
+          <a href="index.html" class="text-white text-decoration-none">Home</a>
+        </li>
+        <li class="breadcrumb-item">
+          <a href="#" class="text-white text-decoration-none">Pages</a>
+        </li>
+        <li class="breadcrumb-item active text-danger" aria-current="page">Vehicles</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- 🌆 CSS Styling -->
+<style>
+.team-hero {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url('./images/corollla.png') center/cover no-repeat; /* 👈 Replace with your background image */
+  height: 50vh; /* Adjust height as needed */
+}
+.breadcrumb-item + .breadcrumb-item::before {
+  color: #fff;
+}
+.breadcrumb a:hover {
+  color: red !important;
+}
+</style>
+
+<!-- 🚗 Our Vehicles Section -->
+<section class="py-5 bg-light text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-3"><span class="text-dark">Our</span> <span class="text-danger">Vehicles</span></h2>
+    <p class="text-muted mb-5">
+      Discover our range of high-quality vehicles designed for comfort, performance, and style. Choose your favorite car and enjoy your ride with us.
+    </p>
+
+    <div id="vehicleCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row justify-content-center g-4">
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm">
+                <img src="./images/2025-tesla-model-s-2-672d42e16475f.jpg" class="card-img-top" alt="Tesla Model S Plaid">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Tesla Model S Plaid</h5>
+                  <p class="text-muted">3.8 Review ⭐⭐⭐⭐☆</p>
+                  <p class="text-danger fw-bold">$170.00/Day</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm">
+                <img src="./images/Hyundai Kona Electric 1_tsw7my.jpg" class="card-img-top" alt="Hyundai Kona Electric">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Hyundai Kona Electric</h5>
+                  <p class="text-muted">4.8 Review ⭐⭐⭐⭐⭐</p>
+                  <p class="text-danger fw-bold">$187.00/Day</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm">
+                <img src="./images/2023-mercedes-amg-c63-s-e-performance-109-65d79697e865a.jpg" class="card-img-top" alt="Mercedes Benz AMG">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Mercedes Benz AMG</h5>
+                  <p class="text-muted">4.5 Review ⭐⭐⭐⭐☆</p>
+                  <p class="text-danger fw-bold">$99.00/Day</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row justify-content-center g-4">
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm">
+                <img src="./images/2025-lexus-rx350-premium-101-66f2dbe526c80.jpg" class="card-img-top" alt="Lexus RX 350">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Lexus RX 350</h5>
+                  <p class="text-muted">4.6 Review ⭐⭐⭐⭐⭐</p>
+                  <p class="text-danger fw-bold">$155.00/Day</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm">
+                <img src="./images/2024-toyota-camry-actf34.jpg" class="card-img-top" alt="Toyota Camry 2024">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Toyota Camry 2024</h5>
+                  <p class="text-muted">4.9 Review ⭐⭐⭐⭐⭐</p>
+                  <p class="text-danger fw-bold">$180.00/Day</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm">
+                <img src="./images/0623pfonautomustang8.jpg" class="card-img-top" alt="Ford Mustang">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Ford Mustang</h5>
+                  <p class="text-muted">4.7 Review ⭐⭐⭐⭐⭐</p>
+                  <p class="text-danger fw-bold">$200.00/Day</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#vehicleCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-danger rounded-circle p-3"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#vehicleCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-danger rounded-circle p-3"></span>
+      </button>
+    </div>
+  </div>
+</section>
+<!-- 🌐 Footer Section -->
+<footer class="bg-dark text-white pt-5 pb-4">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <!-- 🔹 About Us -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-3 text-uppercase">About Us</h5>
+        <p class="about-text">
+          CarDealers is your trusted platform for exploring, buying, and selling cars of all models.
+          We provide expert assistance and genuine automotive services to make your experience seamless and satisfying.
+        </p>
+        <form class="d-flex mt-3">
+          <input type="email" class="form-control me-2 rounded-0" placeholder="Enter your email">
+          <button class="btn btn-danger rounded-0">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- 🔹 Quick Links -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-3 text-uppercase">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">About</a></li>
+          <li><a href="#" class="footer-link">Cars</a></li>
+          <li><a href="#" class="footer-link">Car Type</a></li>
+          <li><a href="#" class="footer-link">Team</a></li>
+          <li><a href="#" class="footer-link">Contact Us</a></li>
+          <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- 🔹 Business Hours -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-3 text-uppercase">Business Hours</h5>
+        <ul class="list-unstyled small">
+          <li class="mb-2">Mon - Friday</li>
+          <li class="business-time mb-2">09:00 AM - 05:00 PM</li>
+          <li class="mb-2">Saturday</li>
+          <li class="business-time mb-2">09:00 AM - 03:00 PM</li>
+          <li class="mb-2">Vacation</li>
+          <li class="business-time">All Sundays are our vacation days.</li>
+        </ul>
+      </div>
+
+      <!-- 🔹 Contact Info -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-3 text-uppercase">Contact Info</h5>
+        <ul class="list-unstyled small">
+          <li><i class="bi bi-geo-alt-fill text-danger me-2"></i> 24 Main Street, Lagos, Nigeria</li>
+          <li><i class="bi bi-envelope-fill text-danger me-2"></i> info@cardealers.com</li>
+          <li><i class="bi bi-telephone-fill text-danger me-2"></i> +234 901 234 5678</li>
+          <li><i class="bi bi-printer-fill text-danger me-2"></i> +234 901 987 6543</li>
+        </ul>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🔻 Bottom Line -->
+    <hr class="border-secondary mt-4">
+    <div class="text-center small">
+      © 2025 <span class="text-danger fw-bold">CarDealers</span>. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+ 

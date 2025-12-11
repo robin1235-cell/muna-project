@@ -1,0 +1,116 @@
+.navbar-nav .nav-link {
+  color: white !important;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: #ff3333 !important;
+  transform: translateY(-2px);
+}
+.navbar-nav .nav-link.active {
+  color: #ff3333 !important;
+  font-weight: bold;
+}
+footer {
+  font-family: 'Poppins', sans-serif;
+}
+
+footer h5 {
+  letter-spacing: 1px;
+}
+
+footer p, footer li {
+  color: white;
+}
+
+.footer-link {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 0.4rem;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #dc3545; /* red hover */
+}
+
+.social-icon {
+  color: white;
+  font-size: 1.3rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #dc3545; /* red hover */
+  transform: scale(1.1);
+}
+/* For circular image hover effect */
+.image-wrapper {
+  width: 150px;
+  height: 150px;
+  position: relative;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  border: 4px solid blue;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.image-wrapper .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: black(0, 0, 0, 0);
+  transition: background-color 0.4s ease;
+}
+
+/* For circular image hover effect */
+.image-wrapper {
+  width: 150px;
+  height: 150px;
+  position: relative;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  border: 4px solid blue;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.image-wrapper .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: black(0, 0, 0, 0);
+  transition: background-color 0.4s ease;
+}
+
+/* Hover turns the image dark */
+.image-wrapper:hover .overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Icon style */
+#support .icon {
+  font-size: 1.3rem;
+  color: blue;
+  transition: color 0.3s ease;
+}
+
+#support .icon:hover {
+  color:black;
+}
+footer {
+  font-family: 'Poppins', sans-serif;
+}

@@ -1,0 +1,35 @@
+footer {
+  font-family: 'Poppins', sans-serif;
+}
+
+footer h5 {
+  letter-spacing: 1px;
+}
+
+footer p, footer li {
+  color: white;
+}
+
+.footer-link {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 0.4rem;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #dc3545; /* red hover */
+}
+
+.social-icon {
+  color: white;
+  font-size: 1.3rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #dc3545; /* red hover */
+  transform: scale(1.1);
+}
+

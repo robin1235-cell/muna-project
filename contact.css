@@ -1,0 +1,82 @@
+/* Hover turns red for all except contact (which is already red) */
+.navbar-nav .nav-link {
+  transition: color 0.3s ease;
+}
+.navbar-nav .nav-link {
+  color: white !important;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: #ff3333 !important;
+  transform: translateY(-2px);
+}
+.top-bar i,
+.top-bar span,
+.top-bar a {
+  color: #fff !important;
+}
+
+.top-bar a:hover {
+  color: #ff0000 !important;
+  transition: color 0.3s ease;
+}
+
+/* Make links turn red on hover */
+.navbar a.nav-link:hover,
+.dropdown-menu a:hover {
+  color: blue !important;
+}
+
+/* Dark dropdown background and red hover */
+.dropdown-menu {
+  background-color: #111 !important;
+}
+
+.dropdown-item:hover {
+  background-color: transparent !important;
+  color: blue !important;
+}
+
+    .me-3{
+        color: black;
+    }
+
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+.form-control:focus {
+  border-color: #dc3545;
+  box-shadow: none;
+}
+footer h5 {
+  letter-spacing: 1px;
+}
+
+footer p, footer li {
+  color: white;
+}
+
+.footer-link {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 0.4rem;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #dc3545; /* red hover */
+}
+
+.social-icon {
+  color: white;
+  font-size: 1.3rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #dc3545; /* red hover */
+  transform: scale(1.1);
+}

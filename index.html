@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<body>
+<!-- 🌍 Responsive Top Bar -->
+<div class="top-bar py-2 bg-primary text-white">
+  <div class="container-fluid px-4">
+    <div class="row align-items-center gy-2">
+      <!-- 📞 Left Side: Contact Info -->
+      <div class="col-12 col-md-6 text-center text-md-start">
+        <small>
+          <span class="me-3 d-block d-md-inline text-white">
+            <i class="bi bi-geo-alt-fill text-white"></i> Nigeria, Lagos, Satellite
+          </span>
+          <span class="me-3 d-block d-md-inline text-white">
+            <i class="bi bi-telephone-fill text-white"></i> +234 803 666 4722
+          </span>
+          <span class="d-block d-md-inline text-white">
+            <i class="bi bi-envelope-fill text-white"></i> bukatee2004@yahoo.com
+          </span>
+        </small>
+      </div>
+
+      <!-- 🌐 Right Side: Social Media -->
+      <div class="col-12 col-md-6 text-center text-md-end">
+        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white me-3"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 🚗 Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center fw-bold text-uppercase text-white" href="index.html">
+      <img src="./images/NOIS.jpg" width="50" alt="Logo" class="me-2">
+      CarDealers
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active text-white" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="/about.html">About</a></li>
+        <!-- <li class="nav-item"><a class="nav-link text-white" href="/vehicle.html">Vehicles</a><ul><li>Toyota</li></ul></li> -->
+        
+        
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle text-white"
+            href="#"
+            id="vehicleDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Vehicles
+          </a>
+          <ul class="dropdown-menu bg-dark border-0 shadow">
+            <li><a class="dropdown-item text-white" href="/brand/toyota.html">Toyota</a></li>
+            <li><a class="dropdown-item text-white" href="mercedes.html">Mercedes Benz</a></li>
+            <li><a class="dropdown-item text-white" href="lexus.html">Lexus</a></li>
+            <li><a class="dropdown-item text-white" href="ford.html">Ford</a></li>
+            <li><a class="dropdown-item text-white" href="hyundai.html">Hyundai</a></li>
+          </ul>
+        </li>
+
+        
+        
+        
+        <li class="nav-item"><a class="nav-link text-white" href="/team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="/blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- 🖼️ Full-Width Carousel -->
+  <div id="carSlider" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="./images/car 1.png" class="d-block w-100" alt="Car 1">
+        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+          <h1 class="text-white fw-bold">Drive Your Dream Car</h1>
+          <button class="btn btn-danger mt-3">Buy a Car</button>
+          <p class="text-light position-absolute bottom-0 end-0 me-3 mb-3">Luxury & Comfort Redefined</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="./images/car2.png" class="d-block w-100" alt="Car 2">
+        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+          <h1 class="text-white fw-bold">Style Meets Performance</h1>
+          <button class="btn btn-danger mt-3">Buy a Car</button>
+          <p class="text-light position-absolute bottom-0 end-0 me-3 mb-3">Experience the Power</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="./images/car3.png" class="d-block w-100" alt="Car 3">
+        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+          <h1 class="text-white fw-bold">Adventure Awaits</h1>
+          <button class="btn btn-danger mt-3">Buy a Car</button>
+          <p class="text-light position-absolute bottom-0 end-0 me-3 mb-3">Built for Every Journey</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="./images/car5.png" class="d-block w-100" alt="Car 4">
+        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+          <h1 class="text-white fw-bold">Innovative Design</h1>
+          <button class="btn btn-danger mt-3">Buy a Car</button>
+          <p class="text-light position-absolute bottom-0 end-0 me-3 mb-3">Technology That Inspires</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="./images/car6.png" class="d-block w-100" alt="Car 5">
+        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+          <h1 class="text-white fw-bold">Luxury in Motion</h1>
+          <button class="btn btn-danger mt-3">Buy a Car</button>
+          <p class="text-light position-absolute bottom-0 end-0 me-3 mb-3">Drive the Future Today</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carSlider" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carSlider" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+ <!-- ===== Features Section ===== -->
+    <section class="features py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">Our Core Features</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card p-4">
+                        <i class="bi bi-car-front fs-1 text-primary mb-3"></i>
+                        <h5>Luxury Vehicles</h5>
+                        <p>We offer the finest cars including Mercedes-Benz, BMW, and Lexus for top-class comfort.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4">
+                        <i class="bi bi-shield-check fs-1 text-primary mb-3"></i>
+                        <h5>Trusted & Safe</h5>
+                        <p>All our vehicles are regularly maintained with full insurance and driver verification.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4">
+                        <i class="bi bi-geo-alt fs-1 text-primary mb-3"></i>
+                        <h5>Nationwide Coverage</h5>
+                        <p>Whether Lagos or Abuja, our services reach you wherever you are in Nigeria.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left side: Text content -->
+      <div class="col-lg-6">
+        <h2 class="mb-3">About Us</h2>
+        <p class="lead">
+          Welcome to <strong>Nice Option Integrated Limited Services</strong> — your trusted
+          partner for reliable and affordable vehicle rentals. With years of experience
+          in the automobile and transportation industry, we take pride in offering
+          our customers the most convenient, efficient, and enjoyable driving experience.
+        </p>
+
+        <p>
+          Our company was founded with a single goal — to make car rental simple, transparent,
+          and accessible to everyone. From individuals looking for short-term rentals to
+          corporate clients who require a fleet for long-term operations, we provide solutions
+          that are flexible and budget-friendly. Our commitment to excellence has helped us
+          earn the trust of thousands of satisfied clients across Nigeria.
+        </p>
+
+        <p>
+          We maintain a wide range of modern vehicles including sedans, SUVs, and executive cars.
+          Each vehicle undergoes regular maintenance, ensuring top performance, safety, and
+          comfort. Our fleet features top models from trusted brands such as Toyota, Mercedes-Benz,
+          and Lexus — perfectly suited for business, leisure, or family use.
+        </p>
+
+        <p>
+          What sets us apart is our dedication to customer satisfaction. Our professional drivers,
+          clean cars, and seamless booking process guarantee a premium experience every time.
+          We also offer airport transfers, inter-state rentals, and chauffeur-driven options for
+          clients who prefer not to drive.
+        </p>
+
+        <p>
+          Whether you need a car for a few hours, a day, or a month, we are ready to serve you
+          with professionalism, honesty, and class. Choose Nice Option Integrated Limited Services
+          today and experience the comfort, reliability, and peace of mind that come with working
+          with true experts in mobility.
+        </p>
+
+        <a href="#services" class="btn btn-primary mt-3 px-4 py-2">Explore Our Services</a>
+      </div>
+
+      <!-- Right side: Corolla image -->
+      <div class="col-lg-6 text-center mt-4 mt-lg-0">
+        <img 
+          src="./images/corollla.png" 
+          alt="Blue Toyota Corolla 2023" 
+          class="img-fluid rounded shadow-lg"
+        >
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- ===== Fleet Section ===== -->
+    <section id="fleet" class="fleet py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">Our vehicles</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="./images/benz.png"
+                            class="card-img-top" alt="Mercedes">
+                        <div class="card-body">
+                            <h5 class="card-title">Mercedes Benz</h5>
+                            <p class="card-text">Red Benz – ultimate comfort and style.</p>
+                            <a href="#" class="btn btn-outline-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="./images/suv.png"
+                            class="card-img-top" alt="SUV">
+                        <div class="card-body">
+                            <h5 class="card-title">Luxury SUV</h5>
+                            <p class="card-text">Spacious comfort for family and business trips.</p>
+                            <a href="#" class="btn btn-outline-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://cdn.pixabay.com/photo/2015/01/19/13/51/car-604019_1280.jpg"
+                            class="card-img-top" alt="Sedan">
+                        <div class="card-body">
+                            <h5 class="card-title">Executive Sedan</h5>
+                            <p class="card-text">Comfortable executive rides for corporate clients.</p>
+                            <a href="#" class="btn btn-outline-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   <section id="services" class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left side: Service details -->
+      <div class="col-lg-6">
+        <h2 class="mb-3">Our Services</h2>
+        <p class="lead">
+          We offer a wide range of vehicle solutions designed to meet your travel and business needs.
+          Whether you're looking for comfort, speed, or luxury — we’ve got you covered.
+        </p>
+
+        <div class="mt-4">
+          <div class="mb-4">
+            <h5><i class="fas fa-car text-primary me-2"></i>Car Rentals</h5>
+            <p>Affordable and flexible car rental packages for daily, weekly, or monthly use.</p>
+          </div>
+
+          <div class="mb-4">
+            <h5><i class="fas fa-plane-departure text-primary me-2"></i>Airport Transfers</h5>
+            <p>On-time, reliable pick-up and drop-off services for all major airports in Nigeria.</p>
+          </div>
+
+          <div class="mb-4">
+            <h5><i class="fas fa-briefcase text-primary me-2"></i>Corporate Hire</h5>
+            <p>Executive car services tailored for business trips, meetings, and company logistics.</p>
+          </div>
+
+          <div>
+            <h5><i class="fas fa-cogs text-primary me-2"></i>Chauffeur Services</h5>
+            <p>Professional drivers available for your comfort and convenience anytime, anywhere.</p>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary mt-3 px-4 py-2">Book a Ride</a>
+      </div>
+
+      <!-- Right side: Lamborghini image -->
+      <div class="col-lg-6 text-center mt-4 mt-lg-0">
+        <img 
+          src="./images/la.webp" 
+          alt="Lamborghini Revuelto" 
+          class="img-fluid rounded shadow-lg"
+        >
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="team" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">
+        Customer <span class="text-danger" style="color: black;">Support</span> Center
+      </h2>
+      <p class="text-muted mx-auto" style="max-width: 700px;">
+“At [Nice option limited integrated services], our customers are at the heart of everything we do. Every call we answer, every message we send, and every problem we solve is guided by one mission — to serve with excellence.
+We believe support is more than assistance; it’s building trust, creating smiles, and making every interaction count.
+Our young, passionate, and highly skilled team stands ready around the clock — not just to respond, but to truly listen, understand, and deliver solutions that inspire confidence.
+Because when you choose us, you’re not just getting a service — you’re gaining a partner who cares about your success.
+      </p>
+    </div>
+
+    <!-- 👨‍💼 Customer Support Section -->
+<section id="support" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">
+        Customer <span class="text-danger">Support</span> Team
+      </h2>
+      <p class="text-muted mx-auto" style="max-width: 700px;">
+        Meet our friendly and dedicated customer support professionals who ensure every client receives the best possible service and assistance.
+      </p>
+    </div>
+
+    <div class="row gy-4">
+      <!-- Support Member 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm text-center p-3 h-100">
+          <img src="https://randomuser.me/api/portraits/men/10.jpg" class="rounded-circle mx-auto mb-3" alt="Support Agent" width="150" height="150">
+          <h5 class="fw-bold">Martin Doe</h5>
+          <p class="text-muted">Customer Support Agent</p>
+        </div>
+      </div>
+
+      <!-- Support Member 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm text-center p-3 h-100">
+          <img src="https://randomuser.me/api/portraits/women/11.jpg" class="rounded-circle mx-auto mb-3" alt="Support Team Lead" width="150" height="150">
+          <h5 class="fw-bold">Martin Doe</h5>
+          <p class="text-muted">Technical Support Lead</p>
+        </div>
+      </div>
+
+      <!-- Support Member 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm text-center p-3 h-100">
+          <img src="https://randomuser.me/api/portraits/men/20.jpg" class="rounded-circle mx-auto mb-3" alt="Chat Specialist" width="150" height="150">
+          <h5 class="fw-bold">Martin Doe</h5>
+          <p class="text-muted">Chat Support Specialist</p>
+        </div>
+      </div>
+
+      <!-- Support Member 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm text-center p-3 h-100">
+          <img src="https://randomuser.me/api/portraits/women/25.jpg" class="rounded-circle mx-auto mb-3" alt="Helpdesk Operator" width="150" height="150">
+          <h5 class="fw-bold">Martin Doe</h5>
+          <p class="text-muted">Helpdesk Operator</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Blog & News Section -->
+<section id="blog" class="py-5" style="background-color:#f8f9fa;">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold display-5">
+        <span class="text-primary">Central</span> <span class="text-danger">Blog & News</span>
+      </h2>
+      <p class="text-muted mx-auto" style="max-width: 700px;">
+        Stay updated with the latest insights, trends, and stories from our team. 
+        We share knowledge, ideas, and innovations that drive our industry forward.
+      </p>
+    </div>
+
+    <!-- Blog Cards -->
+    <div class="row g-4">
+      <!-- Blog 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=60" class="card-img-top" alt="Blog 1">
+          <div class="card-body">
+            <span class="badge bg-primary mb-2">Technology</span>
+            <h5 class="fw-bold mb-3">Driving Innovation Through Digital Transformation</h5>
+            <p class="text-muted">Discover how technology is reshaping the automotive world and creating smarter, more connected experiences.</p>
+            <a href="#" class="text-danger fw-semibold">Read More →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=60" class="card-img-top" alt="Blog 2">
+          <div class="card-body">
+            <span class="badge bg-danger mb-2">Automobile</span>
+            <h5 class="fw-bold mb-3">The Future of Electric Vehicles in 2025</h5>
+            <p class="text-muted">Electric vehicles are no longer the future — they are the present. See how innovation is driving change in mobility.</p>
+            <a href="#" class="text-danger fw-semibold">Read More →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=900&q=60" class="card-img-top" alt="Blog 3">
+          <div class="card-body">
+            <span class="badge bg-dark mb-2">Business</span>
+            <h5 class="fw-bold mb-3">Building Stronger Customer Relationships</h5>
+            <p class="text-muted">Customer care is more than service — it’s trust. Learn how we connect with customers beyond expectations.</p>
+            <a href="#" class="text-danger fw-semibold">Read More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+      <!-- ===== Footer ===== -->
+    <footer id="contact">
+        <div class="container">
+            <p>© 2025 Nice Option Integrated Limited Services. All rights reserved.</p>
+            <p>Email:bukatee2004@yahoo.com| Phone: +234 8036664722</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
